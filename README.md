@@ -253,23 +253,43 @@ Add actual AWS project screenshots in this section.
 ### Screenshots Folder Structure
 
 ```text
-aws-serverless-automation-project/
-│
-├── screenshots/
-│   ├── s3-bucket.png
-│   ├── lambda-function.png
-│   ├── s3-event-notification.png
-│   ├── dynamodb-records.png
-│   ├── sns-notification.png
-│   ├── sqs-queue.png
-│   ├── api-gateway.png
-│   ├── eventbridge.png
-│   ├── ec2-instance.png
-│   ├── systems-manager.png
-│   ├── cloudwatch-alarm.png
-│   └── secrets-manager.png
-│
-└── README.md
+### Actual Project Screenshots
+
+#### 1. S3 Bucket
+![S3 Bucket](screenshots/s3-bucket.png)
+
+#### 2. Lambda Function
+![Lambda Function](screenshots/lambda-function.png)
+
+#### 3. S3 Event Notification
+![S3 Event Notification](screenshots/s3-event-notification.png)
+
+#### 4. DynamoDB Records
+![DynamoDB Records](screenshots/dynamodb-records.png)
+
+#### 5. SNS Notification
+![SNS Notification](screenshots/sns-notification.png)
+
+#### 6. SQS Queue
+![SQS Queue](screenshots/sqs-queue.png)
+
+#### 7. API Gateway
+![API Gateway](screenshots/api-gateway.png)
+
+#### 8. EventBridge Scheduler
+![EventBridge Scheduler](screenshots/eventbridge.png)
+
+#### 9. EC2 Instance
+![EC2 Instance](screenshots/ec2-instance.png)
+
+#### 10. Systems Manager
+![Systems Manager](screenshots/systems-manager.png)
+
+#### 11. CloudWatch Alarm
+![CloudWatch Alarm](screenshots/cloudwatch-alarm.png)
+
+#### 12. Secrets Manager
+![Secrets Manager](screenshots/secrets-manager.png)
 
 
 ```
