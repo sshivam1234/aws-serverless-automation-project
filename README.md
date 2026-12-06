@@ -271,10 +271,7 @@ aws-serverless-automation-project/
 │
 └── README.md
 
-To display a screenshot on GitHub:
 
-```markdown
-![S3 Bucket](screenshots/s3-bucket.png)
 ```
 
 ## Troubleshooting Scenarios
