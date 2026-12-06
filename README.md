@@ -258,16 +258,18 @@ aws-serverless-automation-project/
 ├── screenshots/
 │   ├── s3-bucket.png
 │   ├── lambda-function.png
+│   ├── s3-event-notification.png
 │   ├── dynamodb-records.png
 │   ├── sns-notification.png
 │   ├── sqs-queue.png
 │   ├── api-gateway.png
 │   ├── eventbridge.png
+│   ├── ec2-instance.png
 │   ├── systems-manager.png
-│   └── cloudwatch-alarm.png
+│   ├── cloudwatch-alarm.png
+│   └── secrets-manager.png
 │
 └── README.md
-```
 
 To display a screenshot on GitHub:
 
