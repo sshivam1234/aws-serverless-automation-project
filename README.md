@@ -252,7 +252,7 @@ Add actual AWS project screenshots in this section.
 
 ### Screenshots Folder Structure
 
-```text
+
 ### Actual Project Screenshots
 
 #### 1. S3 Bucket
@@ -291,8 +291,6 @@ Add actual AWS project screenshots in this section.
 #### 12. Secrets Manager
 ![Secrets Manager](screenshots/secrets-manager.png)
 
-
-```
 
 ## Troubleshooting Scenarios
 
